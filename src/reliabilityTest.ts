@@ -16,7 +16,7 @@ export const runReliabilityTest = () => {
 
       const requestTimeSeconds=((i-1)/totalRequests)*operatingTimeHours*3600; // Time in seconds for the current request
        
-      const isSuccessful = Math.random() >=0.02; // Simulate a 10% failure rate
+      const isSuccessful = Math.random() >=0.02; // Simulate a 2% failure rate
         if(isSuccessful) {
             successfulRequests++;
         } else {
